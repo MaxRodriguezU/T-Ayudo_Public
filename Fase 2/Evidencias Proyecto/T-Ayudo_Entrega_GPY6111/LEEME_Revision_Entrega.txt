@@ -1,0 +1,51 @@
+﻿T-AYUDO | ENTREGA GPY6111
+Fecha de consolidación: 09/12/2026
+Equipo: Jonathan Cuevas, Maximiliano Rodríguez y Verónica Contreras Sáez.
+
+CONTENIDO Y CRITERIO
+La carpeta adapta los 32 archivos del ZIP ET_GPY6111 al proyecto T-Ayudo, y añade el documento de apoyo del cronograma. Se reutilizaron los documentos T-Ayudo de gestión preparados anteriormente y se elaboraron los restantes según las secciones de las plantillas de Bibliosfera. Se preserva la organización por IL y el contenido exigido, no necesariamente el diseño exacto de cada plantilla. No se trasladaron los datos ficticios del proyecto Bibliosfera.
+
+VALIDAR ANTES DE ENTREGAR
+- Nombres y cargos formales del Sponsor, Product Owner y Scrum Master; colegio piloto, fecha y firmas de aceptación.
+- Fecha real de cada sprint y actas de retrospectiva: se presentan reconstrucciones temáticas y ventanas propuestas, no actas históricas. La carta Gantt sigue las ventanas relativas del plan de dirección; S5–S6 se subdividen para diferenciar Sala y PIE. El cronograma de apoyo usa el periodo de práctica como referencia, no como evidencia de un calendario Scrum aprobado.
+- El presupuesto de CLP 12.350.000 proviene del plan técnico estratégico y el plan de dirección; se distribuye referencialmente en tres meses, no corresponde a remuneraciones pagadas ni a ingresos o costos reales. Completar gasto, compromisos, ingresos y aprobaciones con respaldo.
+- Verificar resultados de QA, cobertura de reglas Firestore, tiempos de respuesta, horas reales, métricas de avance y cierre. El registro de cambio se basa en el push informado del 29/11/2026 (commit 34308ad); no confirma aprobación, merge ni producción.
+- Las capacidades documentadas o demostradas no implican despliegue productivo ni piloto aceptado. No se incluyen datos identificables de estudiantes.
+
+FORMATOS
+Word .doc se sustituyó por .docx; Visio .vsdx por SVG editable (además del PDF de organigrama), Microsoft Project .mpp por Excel editable (además del PDF Gantt). No se generaron binarios nativos Visio ni Project; estos equivalentes conservan el esquema y la información, no la compatibilidad nativa completa.
+
+INVENTARIO
+IL_01_Constitucion/T-Ayudo_Acta_de_Constitucion.docx
+IL_01_Constitucion/T-Ayudo_Documento_Vision_y_Roles_Scrum.docx
+IL_01_Constitucion/T-Ayudo_Matriz_RACI.xlsx
+IL_01_Interesados/T-Ayudo_Matriz_de_Interesados.xlsx
+IL_01_Interesados/T-Ayudo_Registro_de_Interesados.xlsx
+IL_03_Direccion/T-Ayudo_Plan_de_Direccion_del_Proyecto.docx
+IL_04_Requerimientos/T-Ayudo_Documento_de_Requerimientos_de_Software.docx
+IL_05_Alcance/T-Ayudo_Gestion_del_Alcance.docx
+IL_06_EDT/T-Ayudo_Estructura_de_Desglose_del_Trabajo_EDT.xlsx
+IL_06_EDT/T-Ayudo_Organigrama_EDT.pdf
+IL_06_EDT/T-Ayudo_Organigrama_editable.svg
+IL_07_Cronograma/06_Cronograma_T-Ayudo_PRO.docx
+IL_07_Cronograma/T-Ayudo_Carta_Gantt.pdf
+IL_07_Cronograma/T-Ayudo_Carta_Gantt_editable.xlsx
+IL_08_Costos/T-Ayudo_Control_de_Costos.xlsx
+IL_08_Costos/T-Ayudo_Flujo_Caja.xlsx
+IL_08_Costos/T-Ayudo_Presupuesto_Proyecto.xlsx
+IL_09_Calidad/T-Ayudo_Plan_Gestion_Calidad.docx
+IL_10_Gestion/T-Ayudo_Matriz_Adquisiciones.xlsx
+IL_10_Gestion/T-Ayudo_Plan_Comunicaciones.docx
+IL_10_Gestion/T-Ayudo_Plan_Gestion_Recursos.docx
+IL_11_Cambios/T-Ayudo_Control_de_Cambios.xlsx
+IL_12_Avance/T-Ayudo_Informe_Estado_Avance_Sprint_6.docx
+IL_13_Acta_Cierre/T-Ayudo_Acta_de_Cierre.docx
+IL_14_Informe_Cierre/T-Ayudo_Informe_de_Cierre.docx
+IL_15_Lecciones/T-Ayudo_Lecciones_Aprendidas.xlsx
+Sprint_retrospective/T-Ayudo_Sprint_Retrospective_0.docx
+Sprint_retrospective/T-Ayudo_Sprint_Retrospective_1.docx
+Sprint_retrospective/T-Ayudo_Sprint_Retrospective_2.docx
+Sprint_retrospective/T-Ayudo_Sprint_Retrospective_3.docx
+Sprint_retrospective/T-Ayudo_Sprint_Retrospective_4.docx
+Sprint_retrospective/T-Ayudo_Sprint_Retrospective_5.docx
+Sprint_retrospective/T-Ayudo_Sprint_Retrospective_6.docx
